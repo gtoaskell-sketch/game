@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Neon Memory Match</title>
+    <link rel="stylesheet" href="index.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="game-container">
+        <header>
+            <h1>Neon Memory</h1>
+            <div class="stats">
+                <p>Moves: <span id="moves">0</span></p>
+                <button id="restart-btn">Restart</button>
+            </div>
+        </header>
+
+        <div class="grid-container" id="grid">
+            <!-- Cards will be generated here -->
+        </div>
+    </div>
+
+    <div id="modal" class="modal hidden">
+        <div class="modal-content">
+            <h2>You Win!</h2>
+            <p>You completed the game in <span id="final-moves"></span> moves.</p>
+            <button id="play-again-btn">Play Again</button>
+        </div>
+    </div>
+
+    <script src="game.js"></script>
+</body>
+</html>
